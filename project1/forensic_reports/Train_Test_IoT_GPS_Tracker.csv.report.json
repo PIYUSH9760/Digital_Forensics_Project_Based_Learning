@@ -1,0 +1,40 @@
+{
+  "evidence": "Train_Test_IoT_dataset/Train_Test_IoT_GPS_Tracker.csv",
+  "parser": "Built-in CSV parser (independent dataset analyzer)",
+  "rows": 38960,
+  "columns": 6,
+  "headers": [
+    "date",
+    "time",
+    "latitude",
+    "longitude",
+    "label",
+    "type"
+  ],
+  "labelCounts": {
+    "0": 15000,
+    "1": 23960
+  },
+  "categoryCounts": {
+    "ddos": 5000,
+    "backdoor": 5000,
+    "injection": 5000,
+    "normal": 15000,
+    "password": 5000,
+    "ransomware": 2833,
+    "scanning": 550,
+    "xss": 577
+  },
+  "uniqueIpCount": 0,
+  "firstTime": "25-Apr-19",
+  "lastTime": "27-Apr-19",
+  "note": "Existing label/normality fields are reported as supplied; they are dataset reference labels, not independently verified ground truth.",
+  "integrity": {
+    "algorithm": "SHA-256",
+    "before": "71c6cc302b14822aea699cf41a02dad36089ea59b87a28000b38a44b2d23cb9b",
+    "after": "71c6cc302b14822aea699cf41a02dad36089ea59b87a28000b38a44b2d23cb9b",
+    "match": true,
+    "claim": "Hash match confirms the file bytes did not change during this run; it does not prove who created the evidence or its original authenticity."
+  },
+  "analyzedAt": "2026-11-28T06:49:07.047Z"
+}

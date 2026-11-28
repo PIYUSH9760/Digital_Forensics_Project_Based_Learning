@@ -1,0 +1,39 @@
+Forensic Analysis Report — IoT Motion Light CSV
+===============================================
+Generated: 2026-11-28T06:55:09.890Z
+Evidence: Train_Test_IoT_dataset/Train_Test_IoT_Motion_Light.csv
+Type: IoT/network records (CSV)
+Analyzer: Built-in CSV parser (independent dataset analyzer)
+
+WHAT THE CODE DID
+Read CSV rows and summarized fields, labels/categories, IPs and timestamps.
+
+KEY STATISTICS
+Rows: 39,488
+Columns: 6
+Unique IPs: 0
+First time: 25-Apr-19
+Last time: 27-Apr-19
+
+FINDINGS
+- Read 39,488 data rows and 6 columns.
+- Available fields: date, time, motion_status, light_status, label, type.
+- Most frequent category values: normal (15,000), ddos (5,000), backdoor (5,000).
+- No IP address fields were available.
+- Time values span 25-Apr-19 through 27-Apr-19.
+- Existing label/normality fields are reported as supplied; they are dataset reference labels, not independently verified ground truth.
+
+SIMPLE GRAPH
+normal           ████████████████████████████ 15,000
+ddos             █████████ 5,000
+backdoor         █████████ 5,000
+injection        █████████ 5,000
+password         █████████ 5,000
+ransomware       ████ 2,264
+scanning         ███ 1,775
+xss              █ 449
+
+EVIDENCE INTEGRITY — SHA-256
+Before: e0e145ff3d8145d4ad713380a291248dba74e75a70bd75525719ffaaaf2f5242
+After:  e0e145ff3d8145d4ad713380a291248dba74e75a70bd75525719ffaaaf2f5242
+Result: MATCH — unchanged during analysis

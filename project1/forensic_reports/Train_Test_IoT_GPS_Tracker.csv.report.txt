@@ -1,0 +1,39 @@
+Forensic Analysis Report — IoT GPS Tracker CSV
+==============================================
+Generated: 2026-11-28T06:49:07.047Z
+Evidence: Train_Test_IoT_dataset/Train_Test_IoT_GPS_Tracker.csv
+Type: IoT/network records (CSV)
+Analyzer: Built-in CSV parser (independent dataset analyzer)
+
+WHAT THE CODE DID
+Read CSV rows and summarized fields, labels/categories, IPs and timestamps.
+
+KEY STATISTICS
+Rows: 38,960
+Columns: 6
+Unique IPs: 0
+First time: 25-Apr-19
+Last time: 27-Apr-19
+
+FINDINGS
+- Read 38,960 data rows and 6 columns.
+- Available fields: date, time, latitude, longitude, label, type.
+- Most frequent category values: normal (15,000), ddos (5,000), backdoor (5,000).
+- No IP address fields were available.
+- Time values span 25-Apr-19 through 27-Apr-19.
+- Existing label/normality fields are reported as supplied; they are dataset reference labels, not independently verified ground truth.
+
+SIMPLE GRAPH
+normal           ████████████████████████████ 15,000
+ddos             █████████ 5,000
+backdoor         █████████ 5,000
+injection        █████████ 5,000
+password         █████████ 5,000
+ransomware       █████ 2,833
+xss              █ 577
+scanning         █ 550
+
+EVIDENCE INTEGRITY — SHA-256
+Before: 71c6cc302b14822aea699cf41a02dad36089ea59b87a28000b38a44b2d23cb9b
+After:  71c6cc302b14822aea699cf41a02dad36089ea59b87a28000b38a44b2d23cb9b
+Result: MATCH — unchanged during analysis
